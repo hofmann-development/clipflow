@@ -1,6 +1,10 @@
 # ClipFlow
 
-A lightweight clipboard text manager for Windows 11 or later, written entirely in x86-64 assembly (JWasm/MASM syntax, Win64 calling convention), which is open source now. It runs as a notification area (tray) application without a visible main window.
+<p align="center">
+    <img src="marketing/gumroad/product.png" width="400" alt="ClipFlow">
+</p>
+
+A lightweight clipboard text manager for Windows 11 or later, written entirely in x86-64 assembly (JWasm/MASM syntax, Win64 calling convention). It runs as a notification area (tray) application without a visible main window.
 
 Two global hotkeys:
 
@@ -61,6 +65,8 @@ link /nologo /subsystem:windows /out:<dir>\clipflow.exe <dir>\clipflow.obj <dir>
 `clean.bat` recursively removes `build\`. `d.bat` runs `clean.bat`, then `build.bat`, then packages each edition's executable together with its `doc\user\free`/`doc\user\pro` files and the repository root `LICENSE`/`LICENSE-ASSETS` files (flattened, no subfolder) into `dist\ClipFlowFree.zip` and `dist\ClipFlowPro.zip`.
 
 There is no test suite and no CI. The application is verified by running `clipflow.exe` and exercising both hotkeys, including the cancel paths and template files.
+
+> **Read the writeup:** [Writing Windows Applications in x64 Assembly in 2026](https://medium.com/@stefan_15505/writing-windows-applications-in-x64-assembly-in-2026-5ef2aff293cd) — the toolchain, the Win64 ABI, and every migration trap, with this app as the running example.
 
 ## Prebuilt versions
 

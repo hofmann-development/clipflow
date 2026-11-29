@@ -70,8 +70,10 @@ There is no test suite and no CI. The application is verified by running `clipfl
 
 ## Prebuilt versions
 
-Prebuilt versions are available at:
+Free version:
+- https://www.hofmann-development.com/downloads/clipflow/free/ClipFlowFree.zip
 
+Pro version
 - https://hofmanndevelopment.gumroad.com/l/clipflow-pro
 
 ## Repository layout

@@ -1,5 +1,5 @@
 ;
-; ClipFlow Version 1.0.0
+; ClipFlow Version 1.1.0
 ; Copyright (C) Stefan Hofmann, 2026
 ;
 ; Assemble:

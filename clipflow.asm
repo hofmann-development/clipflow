@@ -14,7 +14,7 @@
 option casemap:none
 option scoped
 option frame:auto
-option win64:1
+option win64:3
 
 WIN32_LEAN_AND_MEAN equ 1
 
@@ -2224,9 +2224,17 @@ messageLoopFinished:
     ret
 RunApplication endp
 
-start:
-    and rsp, -16
+; Program entry point that exits with the application's process exit code.
+;
+; Parameters:
+;   None
+;
+; Returns:
+;   None - Exits through ExitProcess with RunApplication's exit code
+EntryPoint proc frame
     invoke RunApplication
     invoke ExitProcess, eax
+    ret
+EntryPoint endp
 
-end start
+end EntryPoint
